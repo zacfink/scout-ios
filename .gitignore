@@ -1,0 +1,6 @@
+build/
+*.xcodeproj/
+local.env
+.DS_Store
+# holds your token, made by secrets.sh
+Scout/Secrets.swift
